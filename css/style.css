@@ -1,0 +1,110 @@
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Elms Sans', sans-serif;
+}
+
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: rgb(8, 8, 82);
+
+}
+
+
+.card {
+    border: 2px solid lightslategrey;
+    border-radius: 15px;
+    padding: 30px;
+    width: 50%;
+    min-height: 250px;
+    background: rgb(255, 239, 255);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+
+.items {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+    margin-left: 150px;
+}
+
+
+.items p {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 10px;
+    border-radius: 10px;
+
+    background: transparent;
+    color: black;
+    border: 2px solid black;
+
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.items p:hover {
+    background: black;
+    color: white;
+    transform: scale(1.05);
+}
+
+
+.question {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.2rem;
+}
+
+.question input {
+    font-size: 1.5rem;
+    text-align: center;
+    letter-spacing: 5px;
+    padding: 5px;
+    border: 2px solid black;
+    border-radius: 8px;
+    outline: none;
+}
+
+
+.button-group {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.btn {
+    background: transparent;
+    color: black;
+    border: 2px solid black;
+    padding: 10px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+.btn:hover {
+    background: black;
+    color: white;
+    transform: translateY(-2px);
+}
